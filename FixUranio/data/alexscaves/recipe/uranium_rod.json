@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "UIU",
+    "UBU",
+    "UIU"
+  ],
+  "key": {
+    "U": {
+      "item": "alexscaves:uranium"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "id": "alexscaves:uranium_rod",
+    "count": 1
+  }
+}

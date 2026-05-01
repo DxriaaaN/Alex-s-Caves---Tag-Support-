@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "UIU",
+        "IFI",
+        "UIU"
+    ],
+    "key": {
+        "U": {
+            "item": "alexscaves:block_of_uranium"
+        },
+        "I": {
+            "item": "alexscaves:charred_remnant"
+        },
+        "F": {
+            "item": "minecraft:blast_furnace"
+        }
+    },
+    "result": {
+        "id": "alexscaves:nuclear_furnace_component",
+        "count": 1
+    }
+}

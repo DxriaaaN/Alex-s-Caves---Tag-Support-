@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "pattern": [
+        "FBF",
+        " I ",
+        " I "
+    ],
+    "key": {
+        "B": {
+            "item": "alexscaves:block_of_uranium"
+        },
+        "I": {
+            "item": "minecraft:iron_block"
+        },
+        "F": {
+            "item": "alexscaves:charred_remnant"
+        }
+    },
+    "result": {
+        "id": "alexscaves:nuclear_siren",
+        "count": 1
+    }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "UUU",
+    "UUU",
+    "UUU"
+  ],
+  "key": {
+    "U": {
+      "item": "alexscaves:sulfur_dust"
+    }
+  },
+  "result": {
+    "id": "alexscaves:sulfur",
+    "count": 1
+  }
+}
